@@ -3,27 +3,27 @@
 
 Validation Checklist
 
-Test	Status
+Test	                                   Status
 
-Windows Server installation	Pending
+Windows Server installation	             Pending
 
-AD DS installation	Pending
+AD DS installation	                     Pending
 
-Domain controller promotion	Pending
+Domain controller promotion	             Pending
 
-DNS resolution	Pending
+DNS resolution	                         Pending
 
-Organizational unit creation	Pending
+Organizational unit creation	           Pending
 
-User account creation	Pending
+User account creation	                   Pending
 
-Workstation domain join	Pending
+Workstation domain join	                 Pending
 
-Domain user authentication	Pending
+Domain user authentication	             Pending
 
-Group Policy enforcement	Pending
+Group Policy enforcement	               Pending
 
-Security audit execution	Pending
+Security audit execution	               Pending
 
 
 Lessons Learned
