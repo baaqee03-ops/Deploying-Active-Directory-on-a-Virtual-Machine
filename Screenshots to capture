@@ -1,0 +1,41 @@
+<box gap={3}>
+  <row align="start">
+    <AsyncImage query="Windows Server 2022 Server Manager AD DS DNS roles installed dashboard" aspectRatio="16:9" maxWidth="124px"/>
+    <box gap={1}>
+      **01-Server-Manager.png**
+      <caption>Active Directory and DNS roles installed.</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="Windows Active Directory Users and Computers organizational units management console" aspectRatio="16:9" maxWidth="124px"/>
+    <box gap={1}>
+      **02-Organizational-Units.png**
+      <caption>IT, HR, Finance and Security organizational units.</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="Windows Server Group Policy Management domain password policy console" aspectRatio="16:9" maxWidth="124px"/>
+    <box gap={1}>
+      **03-Group-Policy.png**
+      <caption>Password and account lockout policy configuration.</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="Windows 11 computer domain joined system properties domain membership" aspectRatio="16:9" maxWidth="124px"/>
+    <box gap={1}>
+      **04-Domain-Joined.png**
+      <caption>Windows workstation successfully joined to the domain.</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="Windows PowerShell Active Directory Get-ADUser domain password policy terminal output" aspectRatio="16:9" maxWidth="124px"/>
+    <box gap={1}>
+      **05-Security-Audit.png**
+      <caption>PowerShell security audit results.</caption>
+    </box>
+  </row>
+</box>
