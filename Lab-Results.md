@@ -2,6 +2,7 @@
 # Active Directory Lab Validation Results
 
 Validation Checklist
+
 Test	Status
 
 Windows Server installation	Pending
@@ -24,11 +25,14 @@ Group Policy enforcement	Pending
 
 Security audit execution	Pending
 
+
 Lessons Learned
+
 Document technical challenges, troubleshooting steps,
 security findings, and remediation actions here.
 
 Conclusion
+
 Update this section after completing and validating
 the Active Directory lab.
 </CodeBlock>
