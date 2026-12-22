@@ -1,0 +1,55 @@
+
+name: PowerShell Security Validation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Validate PowerShell syntax
+        shell: pwsh
+        run: |
+          $Failed = $false
+
+          $Scripts = Get-ChildItem -Recurse -Filter *.ps1
+
+          if (-not $Scripts) {
+              throw "No PowerShell scripts found."
+          }
+
+          foreach ($Script in $Scripts) {
+              $Tokens = $null
+              $Errors = $null
+
+              [System.Management.Automation.Language.Parser]::ParseFile(
+                  $Script.FullName,
+                  [ref]$Tokens,
+                  [ref]$Errors
+              ) | Out-Null
+
+              if ($Errors.Count -gt 0) {
+                  $Errors | ForEach-Object {
+                      Write-Host $_.Message
+                  }
+
+                  $Failed = $true
+              }
+              else {
+                  Write-Host "PASSED: $($Script.Name)"
+              }
+          }
+
+          if ($Failed) {
+              exit 1
+          }
